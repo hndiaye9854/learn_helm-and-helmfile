@@ -1030,4 +1030,57 @@ kind delete cluster --name tp-helm
 | Templating Helmfile (go-templates) | 5 |
 | Secrets (sops), structure projet, CI/CD | 6 |
 
+
+---
+
+## À propos
+
+Ce TP a été réalisé par **Hamidou NDIAYE** dans le cadre d'un apprentissage approfondi
+de Helm et Helmfile.
+
+**Contact :**
+-  Email : <ndiayehamidou9853@gmail.com>
+-  LinkedIn : [Hamidou NDIAYE](<https://www.linkedin.com/in/hamidou-ndiaye-517ba4280/>)
+-  GitHub : [@hndiaye9854](https://github.com/hndiaye9854)
+
+##  Signaler un problème ou une amélioration
+
+Vous avez trouvé une erreur, une coquille, ou vous avez une suggestion pour améliorer
+ce TP ? Toute contribution est la bienvenue !
+
+**Plusieurs façons de me faire un retour :**
+
+1. **Ouvrir une issue** (recommandé) : [Signaler un problème](https://github.com/hndiaye9854/learn_helm-and-helmfile/issues/new)
+   - Décrivez le problème rencontré
+   - Précisez la partie du TP concernée
+   - Joignez si possible un message d'erreur ou un screenshot
+
+2. **Proposer une correction directe** via une Pull Request :
+```bash
+   git clone https://github.com/hndiaye9854/learn_helm-and-helmfile.git
+   git checkout -b fix/ma-correction
+   # ... vos modifications ...
+   git commit -m "fix: description de la correction"
+   git push origin fix/ma-correction
+```
+
+3. **Me contacter directement** par email ou LinkedIn pour toute question.
+
+##  Contribuer
+
+Les contributions qui enrichissent le TP sont particulièrement bienvenues :
+- Ajout d'exercices ou de cas pratiques
+- Corrections de bugs ou de typos
+- Améliorations de la documentation
+- Adaptations pour d'autres outils (k3d, microk8s...)
+
+##  Licence
+
+Ce TP est partagé librement à des fins éducatives. N'hésitez pas à le réutiliser,
+le forker et l'adapter à vos besoins.
+
 Bon TP ! N'hésite pas à expérimenter, casser les choses et regarder ce qui se passe — c'est comme ça qu'on apprend le mieux. 
+
+---
+
+⭐ **Si ce TP vous a été utile, n'hésitez pas à mettre une étoile au repo !** ⭐
