@@ -581,7 +581,7 @@ Crée un second chart `bookstore-frontend` qui :
 
 ---
 
-## 🎼 PARTIE 4 — Helmfile : Introduction (45 min)
+## PARTIE 4 : Helmfile : Introduction (45 min)
 
 ### 4.1 Pourquoi Helmfile ?
 
