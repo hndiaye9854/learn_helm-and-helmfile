@@ -385,7 +385,7 @@ app.kubernetes.io/managed-by: {{ .Release.Service }}
 {{- end }}
 ```
 
-L'appel se fait avec `{{ include "bookstore-api.labels" . }}` — le `.` final passe le contexte courant.
+L'appel se fait avec `{{ include "bookstore-api.labels" . }}`,  le `.` final passe le contexte courant.
 
 ### 2.7 Tester ton chart
 
@@ -979,11 +979,11 @@ Tu dois livrer le déploiement complet de **BookStore** sur les 3 environnements
 
 ### Critères de validation
 
-- 1. `helmfile -e dev apply` puis `kubectl get all -n bookstore-dev` montre tout en `Running`.
-- 2. `helmfile -e prod template` génère du YAML valide avec les bonnes valeurs.
-- 3. `helmfile -e <env> destroy` nettoie tout proprement.
-- 4. Aucune valeur sensible en clair dans Git pour staging/prod.
-- 5. Code organisé, lisible, commenté.
+-  `helmfile -e dev apply` puis `kubectl get all -n bookstore-dev` montre tout en `Running`.
+-  `helmfile -e prod template` génère du YAML valide avec les bonnes valeurs.
+-  `helmfile -e <env> destroy` nettoie tout proprement.
+-  Aucune valeur sensible en clair dans Git pour staging/prod.
+-  Code organisé, lisible, commenté.
 
 ---
 
