@@ -966,7 +966,7 @@ Tu dois livrer le déploiement complet de **BookStore** sur les 3 environnements
    | API replicas | 1 | 2 | 3 |
    | Frontend replicas | 1 | 2 | 3 |
    | DB persistence | 1Gi | 5Gi | 20Gi |
-   | Ingress | ❌ | ✅ | ✅ |
+   | Ingress | Non | Oui | Oui |
    | Resources | xs | s | m |
    | DB password | en clair (dev.yaml) | secrets sops | secrets sops |
 
@@ -979,11 +979,11 @@ Tu dois livrer le déploiement complet de **BookStore** sur les 3 environnements
 
 ### Critères de validation
 
-- ✅ `helmfile -e dev apply` puis `kubectl get all -n bookstore-dev` montre tout en `Running`.
-- ✅ `helmfile -e prod template` génère du YAML valide avec les bonnes valeurs.
-- ✅ `helmfile -e <env> destroy` nettoie tout proprement.
-- ✅ Aucune valeur sensible en clair dans Git pour staging/prod.
-- ✅ Code organisé, lisible, commenté.
+- 1. `helmfile -e dev apply` puis `kubectl get all -n bookstore-dev` montre tout en `Running`.
+- 2. `helmfile -e prod template` génère du YAML valide avec les bonnes valeurs.
+- 3. `helmfile -e <env> destroy` nettoie tout proprement.
+- 4. Aucune valeur sensible en clair dans Git pour staging/prod.
+- 5. Code organisé, lisible, commenté.
 
 ---
 
@@ -1079,7 +1079,7 @@ Les contributions qui enrichissent le TP sont particulièrement bienvenues :
 Ce TP est partagé librement à des fins éducatives. N'hésitez pas à le réutiliser,
 le forker et l'adapter à vos besoins.
 
-Bon TP ! N'hésite pas à expérimenter, casser les choses et regarder ce qui se passe — c'est comme ça qu'on apprend le mieux. 
+Bon TP ! N'hésite pas à expérimenter, casser les choses et regarder ce qui se passe, c'est comme ça qu'on apprend le mieux. 
 
 ---
 
